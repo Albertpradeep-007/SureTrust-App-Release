@@ -1,6 +1,6 @@
 # SURE ProEd Mobile App
 
-[![Latest Release](https://img.shields.io/badge/Release-v1.1.24-brightgreen.svg)](https://github.com/Albertpradeep-007/SureTrust-App-Release/releases/download/v1.1.24/SURE_ProEd_v1.1.24_release.apk)
+[![Latest Release](https://img.shields.io/badge/Release-v1.1.26-brightgreen.svg)](https://github.com/Albertpradeep-007/SureTrust-App-Release/releases/download/v1.1.26/SURE_ProEd_v1.1.26_release.apk)
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-blue.svg)]()
 [![Organization](https://img.shields.io/badge/Organization-SURE%20Trust-orange.svg)](https://suretrustforruralyouth.com)
 
@@ -12,37 +12,35 @@ Welcome to the official application release repository for **SURE ProEd**, the c
 
 Click the button below to download the latest version for Android:
 
-### ➡️ [Download SURE ProEd v1.1.24 (APK)](https://github.com/Albertpradeep-007/SureTrust-App-Release/releases/download/v1.1.24/SURE_ProEd_v1.1.24_release.apk)
+### ➡️ [Download SURE ProEd v1.1.26 (APK)](https://github.com/Albertpradeep-007/SureTrust-App-Release/releases/download/v1.1.26/SURE_ProEd_v1.1.26_release.apk)
+
+| Attribute | Details |
+| :--- | :--- |
+| **Version Name** | `1.1.26` |
+| **Version Code** | `36` |
+| **APK Filename** | `SURE_ProEd_v1.1.26_release.apk` |
+| **File Size** | `17,623,228 bytes` (~16.8 MB) |
+| **SHA-256 Checksum** | `5dfa67843405774bc1e17261796ae5923e47fcfec51b00538a5d6cc438ec08c6` |
 
 ---
 
-## 🌟 What's New in v1.1.24
+## 🌟 What's New in v1.1.26
 
-### 1. Mentor & Volunteer End Class Time Picker
-- **Explicit End Time Dialog**: When concluding a live session on either the **Mentor Dashboard** or **Class Schedule**, the app explicitly asks: *"What time did the class end?"*.
-- **Interactive Time Picker**: Includes an interactive 12-hour/24-hour time selector defaulted to the current time, with one-tap time adjustment via native Android TimePickerDialog.
-- **Accurate Attendance Cutoff**: Prevents future timestamps and automatically records the exact end time on the server, calculating student participation logs accurately up to that cutoff.
+### 1. In-App OTA Update Engine & Automatic Rollout
+- **Seamless OTA Upgrades**: Restored full Over-The-Air upgrade capabilities with automatic background checks against `https://sureproed.com/api/app/version-check/`.
+- **Cryptographic Signer Verification**: Enhanced security pipeline verifying release certificate lineage and SHA-256 integrity prior to installation.
+- **Android 12+ Lineage Compatibility**: Full support for Android signing lineage across Android 8.0 through Android 15+.
 
-### 2. Dynamic Voice NLU Engine & Omnipresent Voice Controller
-- **Omnipresent Voice Mic**: A dedicated floating voice controller is accessible from any screen in the app when signed in.
-- **Dynamic Natural Language Understanding**: Speak naturally without needing rigid hardcoded keywords. The app dynamically parses questions like *"What is my attendance percentage?"*, *"When is today's lecture?"*, *"Do I have pending assignments?"*, and *"Schedule a class for VLSI"*.
-- **Multilingual Voice Responses**: Listens and speaks back in **English**, **Hindi (हिंदी)**, and **Telugu (తెలుగు)** using real-time Text-to-Speech (TTS).
-- **Auto-Navigation**: Voice commands can automatically navigate to the requested screen with instant voice confirmation.
-
-### 3. Mentor Voice Class Scheduling
-- Mentors can schedule, reschedule, and manage cohort sessions using hands-free voice commands.
-- Automatically directs mentors to the **Class Schedule** with Google Meet link generation.
-
-### 4. Interactive Student Journey & Community Service
-- **Step 15 (Tree Plantation)**: Interactive card with a direct action button (`Open Community Service & Upload Plantation`) to view guidelines and upload plantation proof.
-- **Step 16 (Blood Donation & Helping Society)**: Direct link to submit social responsibility initiatives.
-- **Complete Journey Navigation**: Instant one-tap access to your **Cohort Timetable**, **Class Attendance**, **Course Assignments**, **Skills Training**, **Capstone Project**, and **Official Certificate**.
+### 2. Streamlined Architecture & Performance
+- **Optimized Footprint**: Purged deprecated assistant voice modules for a lighter, faster application startup and reduced memory usage.
+- **Authentic Branding**: Restored official solid SURE TRUST iconography and brand assets across all application surfaces.
+- **Network Resilience**: Upgraded token management, proactive session renewal, and secure HTTPS-only update pipelines.
 
 ---
 
 ## 📱 How to Install
 
-1. Download **`SURE_ProEd_v1.1.24_release.apk`** using the link above.
+1. Download **`SURE_ProEd_v1.1.26_release.apk`** using the link above.
 2. Open the downloaded file from your browser downloads or file manager.
 3. If prompted, enable **"Allow from this source"** in Android Settings.
 4. Tap **Install** (or **Update**).
